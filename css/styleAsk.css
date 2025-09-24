@@ -1,0 +1,21 @@
+.my-input-form {
+    height: 25%;
+    font-size: 14px;
+}
+
+.my-input-form:focus {
+    background: #F84435;
+    color: white;
+    outline: none;
+}
+
+.data-form {
+    button {
+        width: 10%;
+        color: black;
+    }
+    button:active {
+        background: #F84435;
+        color: white;
+    }
+}

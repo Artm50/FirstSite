@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/swiper.min.css">
+
+    <title>vrst</title>
+</head>
+<body>
+    <header style="margin-bottom: 32px;">
+        <div class="container-fluid all-div-header" style="border-bottom: 1px solid #E0E0E0;">
+            <div class="row p-0 m-0">
+                <div class="col-1 d-md-none d-flex
+                 my-orange-box1
+                 d-flex align-items-center justify-content-center">
+                    <img src="img/burgerMenu.png" alt="burger-menu">
+                </div>
+                <button class="col-xxl-3 col-xl col-lg-3 col-md-4 d-md-flex d-none
+                 d-flex align-items-center
+                 p-0">
+                    <img class="header-img-style" src="img/address.png" alt="address" height="16" width="13">
+                    <span>г. Благовещенск, ул. Ленина, 167</span>
+                </button>
+                <button class="col-xxl-2 col-xl col-lg-3 col-md-3 col-sm-8 col-6
+                 d-flex align-items-center justify-content-xl-start justify-content-lg-center justify-content-center
+                 p-0">
+                    <img class="header-img-style ms-2 ms-md-0" src="img/phone.png" alt="phone" height="16" width="16">
+                    <span class="medium-font-muller">8 (4162) 77 78 06</span>
+                </button>
+                <button class="col-xxl-2 col-xl col-lg-2 col-md-2 col d-md-flex d-none
+                 d-flex justify-content-md-end align-items-center justify-content-xl-start
+                 p-0 ">
+                    <span class="medium-font-muller">aodnt@yandex.ru</span>
+                </button>
+                <div class="col-xxl-5 col-xl col-lg-4 col-md-3 col-sm col
+                 d-flex justify-content-end
+                 p-0">
+                    <div class="d-flex align-items-center">
+                        <button class="check-button" style="background: transparent">
+                            <img class="eye-parameter standard" src="img/black-eye.png" alt="black-eye">
+                            <img class="eye-parameter hover" src="img/orange-eye.png" alt="orange-eye">
+                        </button>
+                    </div>
+                    <button class="my-black-box1 check-button-for-div">
+                        <div class="d-flex align-items-center justify-content-center">
+                            <img src="img/search.png" alt="search">
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="container-fluid all-div-header mt-4">
+            <div class="row d-flex align-items-center
+             m-0 p-0">
+                <div class="col-xxl-1 col-xl-1 col-lg-1 col-md-1 d-md-flex d-none
+                 my-orange-box1
+                 d-flex align-items-center justify-content-center ">
+                    <img src="img/burgerMenu.png" alt="burger-menu">
+                </div>
+                <div class="col-xxl-3 col-xl-3 col-lg-3 col-md-3 col-sm-4 col-7
+                d-flex align-items-center justify-content-start
+                 pe-xxl-5 pe-xl-3 pe-lg-5 pe-md-1 pe-0">
+                    <div class="col-2 my-black-box2 d-flex align-items-center justify-content-center">
+                        <img class="mt-1 aodnt-size" src="img/aodntText.png" alt="aodnt-text">
+                    </div>
+                    <div class="col-1
+                    my-orange-box2
+                    d-flex align-items-center justify-content-center">
+                        <ul class="list-unstyled">
+                            <li>амурский</li>
+                            <li>областной</li>
+                            <li>дом народного</li>
+                            <li>творчества</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-xxl-2 col-xl-3 col-lg-2 col-md-2 d-md-inline d-none
+                 m-0 ps-xxl-0 ps-xl-3 ps-lg-0 ps-md-2 pe-xxl-4 pe-xl-5 pe-lg-4 pe-md-0">
+                    <div class="dropdown d-flex align-items-start justify-content-xxl-start align-content-md-end">
+                        <button class="dropdown-toggle d-flex justify-content-start align-items-center
+                         dropdown-menu-style no-caret"
+                                type="button" data-bs-toggle="dropdown"
+                                style="border-color: transparent;" aria-expanded="false"
+                                data-bs-offset="0 0">
+                            События
+                            <span class="arrow"></span>
+                        </button>
+                        <ul class="dropdown-menu dropdown-list-style">
+                            <li><a class="dropdown-item dropdown-elem-list" href="#">Афиша</a></li>
+                            <li><a class="dropdown-item dropdown-elem-list" href="#">Голосования</a></li>
+                            <li><a class="dropdown-item dropdown-elem-list" href="#">Галерея</a></li>
+                            <li><a class="dropdown-item dropdown-elem-list" href="#">Новости</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-xxl-1 col-xl-1 col-lg-1 col-md-1 d-md-flex d-none
+                 m-0 p-0 ps-md-1
+                 d-flex justify-content-start align-items-center">
+                    <spaspan class="header-sub-menu">О нас</spaspan>
+                    <span class="arrow"></span>
+                </div>
+                <div class="col-xxl-1 col-xl-1 col-lg-1 col-md-2 d-md-flex d-none
+                m-0 p-0
+                d-flex justify-content-xl-end justify-content-lg-center justify-content-md-center align-items-center ">
+                    <span class="header-sub-menu">Кду</span>
+                    <span class="arrow"></span>
+                </div>
+                <div class="col d-flex justify-content-end align-items-center
+                me-1 p-md-0">
+                    <button style="background: transparent" class="check-button">
+                        <img class="standard" src="img/instagram-standard.png" alt="instagram-standard">
+                        <img class="hover" src="img/instagram-hover.png" alt="instagram-hover">
+                    </button>
+                    <button style="background: transparent" class="check-button">
+                        <img class="standard ms-xxl-4 ms-xl-4 ms-lg-4 ms-md-4 ms-sm-4 ms-2" src="img/youtube-standard.png" alt="youtube-standard">
+                        <img class="hover ms-xxl-4 ms-xl-4 ms-lg-4 ms-md-4 ms-sm-4 ms-2" src="img/youtube-hover.png" alt="youtube-hover">
+                    </button>
+                    <button style="background: transparent" class="check-button">
+                        <img class="standard ms-xxl-4 ms-xl-4 ms-lg-4 ms-md-4 ms-sm-4 ms-2" src="img/vk-standard.png" alt="vk-standard">
+                        <img class="hover ms-xxl-4 ms-xl-4 ms-lg-4 ms-md-4 ms-sm-4 ms-2" src="img/vk-hover.png" alt="vk-hover">
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- Основное пространство -->
+    <main>
+        <!--    Начало нового блока    -->
+        <div class="container-fluid all-div-main d-flex
+        pb-xxl-5 pb-xl-5 pb-md-5 pb-sm-0">
+            <div class="d-flex align-items-end w-100 justify-content-center" style="background: white;">
+                <div class="d-flex align-items-md-start justify-content-md-start justify-content-center flex-wrap
+                main-con-dance-man">
+                    <h1 class="mt-0 mb-0">Большьй концерт</h1>
+                    <h1 class="mt-0 mb-0">хореграфического</h1>
+                    <h1 class="mt-0 mb-0">ансамбля <q>Мы</q></h1>
+                    <span class="w-100 re-font-size text-md-start text-center" style="margin-top: 3%;">Билеты в кассах АОДНТ</span>
+                    <span class="w-100 re-font-size text-md-start text-center">ул. Ленина, 167</span>
+                    <div class="d-flex align-items-md-start justify-content-md-start align-items-center justify-content-center
+                     w-100" style="margin-top: 10%; padding-bottom: 10%;">
+                        <div class="my-black-box-main1">
+                            <button class="text-center hover-button">
+                                Подробнее
+                            </button>
+                        </div>
+                        <div class="my-orange-box-main1 d-flex justify-content-center align-items-center">
+                            <img class="img-click-style" src="img/click.png" alt="click">
+                        </div>
+                    </div>
+                </div>
+                <div class="my-black-box-main2 align-items-end d-none d-md-flex">
+                    <div class="my-orange-box-main2 text-center">
+                        <h2 style="margin-top: 15%">15.09</h2>
+                        <h2>18:00</h2>
+                    </div>
+                </div>
+                <div class="w-100 h-100 image-container d-none d-md-inline">
+                    <div class="slider-photo position-absolute" style="width: 10px">
+                        <button id="box-slider1" class="black-box-for-slider"></button>
+                        <button id="box-slider2" class="black-box-for-slider"></button>
+                        <button id="box-slider3" class="black-box-for-slider"></button>
+                    </div>
+                    <img id="dance-man1" class="img-dance-man" src="img/danceManFirst.png" alt="dance-man">
+                </div>
+            </div>
+        </div>
+        <div class="container-fluid all-div-main d-flex d-md-none">
+            <div class="d-flex d-md-none align-items-end bg-white mb-3 pe-0">
+                <div class="my-black-box-main2 d-flex align-items-end">
+                    <div class="my-orange-box-main2 text-center">
+                        <h2 style="margin-top: 15%">15.09</h2>
+                        <h2>18:00</h2>
+                    </div>
+                </div>
+                <div class="w-100 h-100 image-container">
+                    <div class="slider-photo position-absolute" style="width: 10px">
+                        <button id="box-slider4" class="black-box-for-slider"></button>
+                        <button id="box-slider5" class="black-box-for-slider"></button>
+                        <button id="box-slider6" class="black-box-for-slider"></button>
+                    </div>
+                    <img id="dance-man2" class="img-dance-man" src="img/danceManFirst.png" alt="dance-man">
+                </div>
+            </div>
+        </div>
+        <!--    Начало нового блока    -->
+        <div class="container-fluid all-div-main d-flex flex-md-row flex-wrap justify-content-center pb-md-5 pb-3">
+            <div class="col-md-4 d-none d-md-flex align-items-center justify-content-start ps-2">
+                <img class="header-img-style" src="img/phone.png" alt="phone-again" height="16" width="16">
+                <span class="medium-font-muller">8 (4162) 77 78 06</span>
+                <span class="medium-font-muller" style="margin-left: 1%; color: #a5a5a5">(касса)</span>
+            </div>
+            <div class="col-md-4 col-6
+             d-flex justify-content-md-center align-content-center
+             ps-md-0 ps-2">
+                <span>Афиша</span>
+            </div>
+            <div class="col-md-4 col-6 d-flex align-items-center justify-content-end">
+                <a class="medium-font-muller decoration-p pe-lg-1 pe-md-2 pe-2" href="#">Смотреть всё</a>
+            </div>
+            <div class="col-12 d-flex d-md-none align-items-center justify-content-start ps-2">
+                <img class="header-img-style" src="img/phone.png" alt="phone-again" height="16" width="16">
+                <span class="medium-font-muller">8 (4162) 77 78 06</span>
+                <span class="medium-font-muller" style="margin-left: 1%; color: #a5a5a5">(касса)</span>
+            </div>
+        </div>
+        <!--    Начало нового блока    -->
+        <div class="slider3">
+            <div class="swiper-container3">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                <!--            Первая карточка     -->
+                        <div id="card1" class="
+                        card-in-main-container
+                        p-0 me-xxl-3 me-xl-2 me-lg-3 me-md-3 me-3">
+                            <div class="d-flex justify-content-end w-100">
+                                <div class="orange-container-card d-flex justify-content-center align-items-center">
+                                    <span class="text-year">6+</span>
+                                </div>
+                            </div>
+                            <div class="black-container-card d-flex" style="margin-top: -5%">
+                                <span class="text-direction">Направление</span>
+                            </div>
+                            <p class="text-event">Название события</p>
+                            <img class="photo-card" src="img/danceWoman.png" alt="dance-woman">
+                            <div class="d-flex justify-content-center align-content-center pt-4">
+                                <button id="more-details1" class="my-black-box-card text-center" style="font-size: 12px">
+                                    Подробнее
+                                </button>
+                                <div class="my-orange-box-card d-flex justify-content-center align-items-center p-3">
+                                    <img src="img/click.png" alt="click-again1" width="24" style=""/>
+                                </div>
+                            </div>
+                        </div>
+                <!--            Открытая карточка    -->
+                        <div id="open-card1" class="
+                        card-in-main-container-more-data
+                        p-0 me-xxl-3 me-xl-2 me-lg-3 me-md-3 me-3" style="display: none;">
+                            <div class="d-flex justify-content-end w-100">
+                                <button class="white-container-card d-flex justify-content-center align-items-center p-3">
+                                    <img id="cross1" src="img/cross.png" width="16" alt="cross1">
+                                </button>
+                            </div>
+                            <div class="for-more-data-container-card">
+                                <span>Название события</span>
+                            </div>
+                            <div class="sub-white-container-card">
+                                <p>26.01.2021</p>
+                            </div>
+                            <div class="d-flex justify-content-md-start for-time-in-open-card">
+                                <button class="for-time-container-card
+                                me-xl-3 me-lg-3 me-md-2 me-2
+                                 d-flex justify-content-center align-items-center" style="">
+                                    <div class="for-time-container-card-inside d-flex align-items-center justify-content-center">
+                                        11:50
+                                    </div>
+                                </button>
+                                <button class="for-time-container-card
+                                 me-xl-3 me-lg-3 me-md-2 me-2
+                                 d-flex justify-content-center align-items-center" style="">
+                                    <div class="for-time-container-card-inside d-flex align-items-center justify-content-center">
+                                        14:10
+                                    </div>
+                                </button>
+                                <button class="for-time-container-card
+                                 ms-xl-0 ms-lg-0 ms-md-0
+                                 d-flex justify-content-center align-items-center">
+                                    <div class="for-time-container-card-inside d-flex align-items-center justify-content-center">
+                                        19:10
+                                    </div>
+                                </button>
+                            </div>
+                            <div class="d-flex justify-content-start for-time-in-open-card">
+                                <button class="for-time-container-card
+                                d-flex justify-content-center align-items-center">
+                                    <div class="for-time-container-card-inside d-flex align-items-center justify-content-center">
+                                        20:40
+                                    </div>
+                                </button>
+                            </div>
+                            <div class="sub-white-container-card">
+                                <p>27.01.2021</p>
+                            </div>
+                            <div class="d-flex justify-content-md-start for-time-in-open-card">
+                                <button class="for-time-container-card
+                                me-xl-3 me-lg-3 me-md-2 me-2
+                                 d-flex justify-content-center align-items-center" style="">
+                                    <div class="for-time-container-card-inside d-flex align-items-center justify-content-center">
+                                        11:50
+                                    </div>
+                                </button>
+                                <button class="for-time-container-card
+                                 me-xl-3 me-lg-3 me-md-2 me-2
+                                 d-flex justify-content-center align-items-center" style="">
+                                    <div class="for-time-container-card-inside d-flex align-items-center justify-content-center">
+                                        14:10
+                                    </div>
+                                </button>
+                                <button class="for-time-container-card
+                                 ms-xl-0 ms-lg-0 ms-md-0
+                                 d-flex justify-content-center align-items-center">
+                                    <div class="for-time-container-card-inside d-flex align-items-center justify-content-center">
+                                        19:10
+                                    </div>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                <!--            Вторая карточка   -->
+                    <div class="swiper-slide">
+                        <div id="card2" class="
+                        card-in-main-container
+                        p-0 me-xxl-3 me-xl-2 me-lg-3 me-md-3 me-3">
+                            <div class="d-flex justify-content-end w-100">
+                                <div class="orange-container-card d-flex justify-content-center align-items-center">
+                                    <span class="text-year">18+</span>
+                                </div>
+                            </div>
+                            <div class="black-container-card d-flex" style="margin-top: -5%">
+                                <span class="text-direction">Кино</span>
+                            </div>
+                            <p class="text-event">К/ф <q>Маленькие волшебницы</q></p>
+                            <img class="photo-card" src="img/littleWitch.png" alt="little-witch">
+                            <div class="d-flex justify-content-center align-content-center" style="padding-top: 28px;">
+                                <button id="more-details2" class="my-black-box-card text-center" style="font-size: 12px">
+                                    Подробнее
+                                </button>
+                                <div class="my-orange-box-card d-flex justify-content-center align-items-center p-3">
+                                    <img src="img/click.png" alt="click-again2" width="24" style=""/>
+                                </div>
+                            </div>
+                        </div>
+                <!--            Открытая карточка    -->
+                        <div id="open-card2" class="
+                        card-in-main-container-more-data
+                        p-0 me-xxl-3 me-xl-2 me-lg-3 me-md-3 me-3" style="display: none;">
+                            <div class="d-flex justify-content-end w-100">
+                                <button class="white-container-card d-flex justify-content-center align-items-center p-3">
+                                    <img id="cross2" src="img/cross.png" width="16" alt="cross2">
+                                </button>
+                            </div>
+                            <div class="for-more-data-container-card">
+                                <span>К/ф <q>Маленькие волшебницы</q></span>
+                            </div>
+                           <div class="sub-white-container-card">
+                                <p>26.01.2021</p>
+                            </div>
+                            <div class="d-flex justify-content-md-start for-time-in-open-card">
+                                <button class="for-time-container-card
+                                me-xl-3 me-lg-3 me-md-2 me-2
+                                 d-flex justify-content-center align-items-center" style="">
+                                    <div class="for-time-container-card-inside d-flex align-items-center justify-content-center">
+                                        11:50
+                                    </div>
+                                </button>
+                                <button class="for-time-container-card
+                                 me-xl-3 me-lg-3 me-md-2 me-2
+                                 d-flex justify-content-center align-items-center" style="">
+                                    <div class="for-time-container-card-inside d-flex align-items-center justify-content-center">
+                                        14:10
+                                    </div>
+                                </button>
+                                <button class="for-time-container-card
+                                 ms-xl-0 ms-lg-0 ms-md-0
+                                 d-flex justify-content-center align-items-center">
+                                    <div class="for-time-container-card-inside d-flex align-items-center justify-content-center">
+                                        19:10
+                                    </div>
+                                </button>
+                            </div>
+                            <div class="d-flex justify-content-start for-time-in-open-card">
+                                <button class="for-time-container-card
+                                d-flex justify-content-center align-items-center">
+                                    <div class="for-time-container-card-inside
+                                    d-flex align-items-center justify-content-center">
+                                        20:40
+                                    </div>
+                                </button>
+                            </div>
+                            <div class="sub-white-container-card">
+                                <p>27.01.2021</p>
+                            </div>
+                            <div class="d-flex justify-content-md-start for-time-in-open-card">
+                                <button class="for-time-container-card
+                                me-xl-3 me-lg-3 me-md-2 me-2
+                                 d-flex justify-content-center align-items-center" style="">
+                                    <div class="for-time-container-card-inside d-flex align-items-center justify-content-center">
+                                        11:50
+                                    </div>
+                                </button>
+                                <button class="for-time-container-card
+                                 me-xl-3 me-lg-3 me-md-2 me-2
+                                 d-flex justify-content-center align-items-center" style="">
+                                    <div class="for-time-container-card-inside d-flex align-items-center justify-content-center">
+                                        14:10
+                                    </div>
+                                </button>
+                                <button class="for-time-container-card
+                                 ms-xl-0 ms-lg-0 ms-md-0
+                                 d-flex justify-content-center align-items-center">
+                                    <div class="for-time-container-card-inside d-flex align-items-center justify-content-center">
+                                        19:10
+                                    </div>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                <!--            Третья карточка    -->
+                    <div class="swiper-slide">
+                        <div id="card3" class="
+                        card-in-main-container
+                        p-0 me-xxl-3 me-xl-2 me-lg-3 me-md-3 me-3">
+                            <div class="d-flex justify-content-end w-100">
+                                <div class="orange-container-card d-flex justify-content-center align-items-center">
+                                    <span class="text-year">18+</span>
+                                </div>
+                            </div>
+                            <div class="black-container-card d-flex" style="margin-top: -5%">
+                                <span class="text-direction">концерты</span>
+                            </div>
+                            <p class="text-event">Выставка национально- культурных объединений</p>
+                            <img class="photo-card" src="img/nationalCultures.png" alt="national-cultures">
+                            <div class="d-flex justify-content-center align-content-center" style="padding-top: 28px;">
+                                <button id="more-details3" class="my-black-box-card text-center" style="font-size: 12px">
+                                    Подробнее
+                                </button>
+                                <div class="my-orange-box-card d-flex justify-content-center align-items-center  p-3">
+                                    <img src="img/click.png" alt="click-again3" width="24" style=""/>
+                                </div>
+                            </div>
+                        </div>
+                <!--            Открытая карточка    -->
+                        <div id="open-card3" class="
+                        card-in-main-container-more-data
+                        p-0 me-xxl-3 me-xl-2 me-lg-3 me-md-3 me-3" style="display: none;">
+                            <div class="d-flex justify-content-end w-100">
+                                <button class="white-container-card d-flex justify-content-center align-items-center p-3">
+                                    <img id="cross3" src="img/cross.png" width="16" alt="cross3">
+                                </button>
+                            </div>
+                            <div class="for-more-data-container-card">
+                                <span>Выставка национально- культурных объединений</span>
+                            </div>
+                            <div class="sub-white-container-card">
+                                <p>26.01.2021</p>
+                            </div>
+                            <div class="d-flex justify-content-md-start for-time-in-open-card">
+                                <button class="for-time-container-card
+                                me-xl-3 me-lg-3 me-md-2 me-2
+                                 d-flex justify-content-center align-items-center" style="">
+                                    <div class="for-time-container-card-inside d-flex align-items-center justify-content-center">
+                                        11:50
+                                    </div>
+                                </button>
+                                <button class="for-time-container-card
+                                 me-xl-3 me-lg-3 me-md-2 me-2
+                                 d-flex justify-content-center align-items-center" style="">
+                                    <div class="for-time-container-card-inside d-flex align-items-center justify-content-center">
+                                        14:10
+                                    </div>
+                                </button>
+                                <button class="for-time-container-card
+                                 ms-xl-0 ms-lg-0 ms-md-0
+                                 d-flex justify-content-center align-items-center">
+                                    <div class="for-time-container-card-inside d-flex align-items-center justify-content-center">
+                                        19:10
+                                    </div>
+                                </button>
+                            </div>
+                            <div class="d-flex justify-content-start for-time-in-open-card">
+                                <button class="for-time-container-card d-flex justify-content-center align-items-center">
+                                    <div class="for-time-container-card-inside
+                                    d-flex align-items-center justify-content-center">
+                                        20:40
+                                    </div>
+                                </button>
+                            </div>
+                            <div class="sub-white-container-card">
+                                <p>27.01.2021</p>
+                            </div>
+                            <div class="d-flex justify-content-md-start for-time-in-open-card">
+                                <button class="for-time-container-card
+                                me-xl-3 me-lg-3 me-md-2 me-2
+                                 d-flex justify-content-center align-items-center" style="">
+                                    <div class="for-time-container-card-inside d-flex align-items-center justify-content-center">
+                                        11:50
+                                    </div>
+                                </button>
+                                <button class="for-time-container-card
+                                 me-xl-3 me-lg-3 me-md-2 me-2
+                                 d-flex justify-content-center align-items-center" style="">
+                                    <div class="for-time-container-card-inside d-flex align-items-center justify-content-center">
+                                        14:10
+                                    </div>
+                                </button>
+                                <button class="for-time-container-card
+                                 ms-xl-0 ms-lg-0 ms-md-0
+                                 d-flex justify-content-center align-items-center">
+                                    <div class="for-time-container-card-inside d-flex align-items-center justify-content-center">
+                                        19:10
+                                    </div>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                <!--            Четвёртая карточка   -->
+                    <div class="swiper-slide">
+                        <div id="card4" class="
+                        card-in-main-container
+                        p-0">
+                            <div class="d-flex justify-content-end w-100">
+                                <div class="orange-container-card d-flex justify-content-center align-items-center">
+                                    <span class="text-year">18+</span>
+                                </div>
+                            </div>
+                            <div class="black-container-card d-flex" style="margin-top: -5%">
+                                <span class="text-direction">концерты</span>
+                            </div>
+                            <p class="text-event">Показ записи концерта <q>Поет село родное</q></p>
+                            <img class="photo-card" src="img/poet.png" alt="poet">
+                            <div class="d-flex justify-content-center align-content-center pb-md-5" style="padding-top: 28px;">
+                                <button id="more-details4" class="my-black-box-card text-center" style="font-size: 12px">
+                                    Подробнее
+                                </button>
+                                <div class="my-orange-box-card d-flex justify-content-center align-items-center p-3">
+                                    <img src="img/click.png" alt="click-again4" width="24" style=""/>
+                                </div>
+                            </div>
+                        </div>
+                <!--            Открытая карточка    -->
+                        <div id="open-card4" class="
+                         card-in-main-container-more-data p-0" style="display: none;">
+                            <div class="d-flex justify-content-end w-100">
+                                <button class="white-container-card d-flex justify-content-center align-items-center p-3">
+                                    <img id="cross4" src="img/cross.png" width="16" alt="cross4">
+                                </button>
+                            </div>
+                            <div class="for-more-data-container-card">
+                                <span>Показ записи концерта <q>Поет село родное</q></span>
+                            </div>
+                            <div class="sub-white-container-card">
+                                <p>26.01.2021</p>
+                            </div>
+                            <div class="d-flex justify-content-md-start for-time-in-open-card">
+                                <button class="for-time-container-card
+                                me-xl-3 me-lg-3 me-md-2 me-2
+                                 d-flex justify-content-center align-items-center" style="">
+                                    <div class="for-time-container-card-inside d-flex align-items-center justify-content-center">
+                                        11:50
+                                    </div>
+                                </button>
+                                <button class="for-time-container-card
+                                 me-xl-3 me-lg-3 me-md-2 me-2
+                                 d-flex justify-content-center align-items-center" style="">
+                                    <div class="for-time-container-card-inside d-flex align-items-center justify-content-center">
+                                        14:10
+                                    </div>
+                                </button>
+                                <button class="for-time-container-card
+                                 ms-xl-0 ms-lg-0 ms-md-0
+                                 d-flex justify-content-center align-items-center">
+                                    <div class="for-time-container-card-inside d-flex align-items-center justify-content-center">
+                                        19:10
+                                    </div>
+                                </button>
+                            </div>
+                            <div class="d-flex justify-content-start for-time-in-open-card">
+                                <button class="for-time-container-card d-flex justify-content-center align-items-center">
+                                    <div class="for-time-container-card-inside
+                                     d-flex align-items-center justify-content-center">
+                                        20:40
+                                    </div>
+                                </button>
+                            </div>
+                            <div class="sub-white-container-card">
+                                <p>27.01.2021</p>
+                            </div>
+                            <div class="d-flex justify-content-md-start for-time-in-open-card">
+                                <button class="for-time-container-card
+                                me-xl-3 me-lg-3 me-md-2 me-2
+                                 d-flex justify-content-center align-items-center" style="">
+                                    <div class="for-time-container-card-inside d-flex align-items-center justify-content-center">
+                                        11:50
+                                    </div>
+                                </button>
+                                <button class="for-time-container-card
+                                 me-xl-3 me-lg-3 me-md-2 me-2
+                                 d-flex justify-content-center align-items-center" style="">
+                                    <div class="for-time-container-card-inside d-flex align-items-center justify-content-center">
+                                        14:10
+                                    </div>
+                                </button>
+                                <button class="for-time-container-card
+                                 ms-xl-0 ms-lg-0 ms-md-0
+                                 d-flex justify-content-center align-items-center">
+                                    <div class="for-time-container-card-inside d-flex align-items-center justify-content-center">
+                                        19:10
+                                    </div>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- scrollbar -->
+                <div class="container-fluid all-div-main mt-5 swiper-container-horizontal d-flex">
+                    <div class="swiper-scrollbar3"></div>
+                </div>
+            </div>
+        </div>
+        <!-- Начало нового блока -->
+        <div class="container-fluid bg-white news">
+            <div class="container-fluid all-div-main d-flex justify-content-center
+             pt-xxl-5 pt-xl-5 pt-lg-4 pt-md-4 pt-5">
+                <div class="col d-md-flex align-items-center justify-content-start d-none"></div>
+                <div class="col d-flex justify-content-center align-content-center">
+                    <span>Новости</span>
+                </div>
+                <div class="col d-flex align-items-center justify-content-end">
+                    <a class="medium-font-muller decoration-p" href="#">Смотреть всё</a>
+                </div>
+            </div>
+            <!-- Сами новости -->
+            <div class="slider2">
+                <div class="swiper-container2">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <button class="gray-news-block-outside d-flex align-content-center justify-content-center
+                            p-0 me-2">
+                                <div class="bg-white white-news-block d-flex align-content-start flex-wrap mb-2">
+                                    <div class="gray-news-block-inside align-items-center justify-content-center">
+                                        <span>18.01.2021</span>
+                                    </div>
+                                    <span class="text-start for-p-news">14 января в Приамурье стартует Всероссийская акция «Онлайн-колядки»</span>
+                                </div>
+                            </button>
+                        </div>
+                        <div class="swiper-slide">
+                            <button class="gray-news-block-outside d-flex align-content-center justify-content-center
+                            p-0 me-2">
+                                <div class="bg-white white-news-block d-flex align-content-start flex-wrap mb-2">
+                                    <div class="gray-news-block-inside align-items-center justify-content-center">
+                                        <span>18.01.2021</span>
+                                    </div>
+                                    <span class="text-start for-p-news">14 января в Приамурье стартует Всероссийская акция «Онлайн-колядки»</span>
+                                </div>
+                            </button>
+                        </div>
+                        <div class="swiper-slide">
+                            <button class="gray-news-block-outside d-flex align-content-center justify-content-center
+                            p-0 me-2">
+                                <div class="bg-white white-news-block d-flex align-content-start flex-wrap mb-2">
+                                    <div class="gray-news-block-inside align-items-center justify-content-center">
+                                        <span>18.01.2021</span>
+                                    </div>
+                                    <span class="text-start for-p-news">14 января в Приамурье стартует Всероссийская акция «Онлайн-колядки»</span>
+                                </div>
+                            </button>
+                        </div>
+                        <div class="swiper-slide">
+                            <button class="gray-news-block-outside d-flex align-content-center justify-content-center
+                            p-0 me-2">
+                                <div class="bg-white white-news-block d-flex align-content-start flex-wrap mb-2">
+                                    <div class="gray-news-block-inside align-items-center justify-content-center">
+                                        <span>18.01.2021</span>
+                                    </div>
+                                    <span class="text-start for-p-news">14 января в Приамурье стартует Всероссийская акция «Онлайн-колядки»</span>
+                                </div>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- scrollbar -->
+                    <div class="container-fluid all-div-main mt-5 swiper-container-horizontal d-flex">
+                        <div class="swiper-scrollbar2"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container-fluid all-div-main d-flex justify-content-center pt-5 pb-4">
+            <div class="col d-flex align-items-center justify-content-start"></div>
+            <div class="col d-flex justify-content-center align-content-center">
+                <span>Галерея</span>
+            </div>
+            <div class="col d-flex align-items-center justify-content-end">
+                <a class="medium-font-muller decoration-p" href="#">Смотреть всё</a>
+            </div>
+        </div>
+        <div class="slider">
+            <div class="swiper-container">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <img class="gallery-img" src="img/danceManFirst.png" alt="dance-man-again">
+                    </div>
+                    <div class="swiper-slide">
+                        <img class="gallery-img" src="img/danceWomanGallery.png" alt="dance-woman-gallery">
+                    </div>
+                    <div class="swiper-slide">
+                        <img class="gallery-img" src="img/legSplitGallery.png" alt="let-split-gallery">
+                    </div>
+                    <div class="swiper-slide">
+                        <img class="gallery-img" src="img/danceWomanBlueGallery.png" alt="dance-woman-blue-gallery">
+                    </div>
+                    <div class="swiper-slide">
+                        <img class="gallery-img" src="img/awardingGallery.png" alt="awarding-gallery">
+                    </div>
+                </div>
+
+                <!-- scrollbar -->
+                <div class="container-fluid all-div-main mt-5 swiper-container-horizontal d-flex">
+                    <div class="swiper-scrollbar"></div>
+                </div>
+            </div>
+        </div>
+        <!-- Спонсоры -->
+        <div class="container-fluid all-div-main d-flex bg-white" style="padding-bottom: 60px; padding-top: 60px;">
+            <button id="slide-back" onclick="clickBack()" class="d-flex justify-content-center align-items-center img-arrow right-arrow" style="z-index: 1">
+                <img src="img/rightArrow.png" alt="" width="11" height="19">
+            </button>
+            <div class="row
+            d-md-flex justify-content-md-center justify-content-center
+            my-slider">
+                <button id="partner1"
+                        class="col-xxl col-xl-6 col-lg-6 col-md-6 col-6
+                 black-partner-block-outside d-flex align-items-center justify-content-center
+                  p-0 me-xxl-2 me-xl-4 me-lg-4 me-md-4 me-4 mb-xl-3 mb-lg-3 mb-md-3 mb-3">
+                    <div class="white-partner-block-inside d-flex justify-content-center align-items-center p-4">
+                        <img class="w-100" src="img/ministryOfCulturePartners.png" alt="ministry-of-culture-partner">
+                    </div>
+                </button>
+                <button id="partner2"
+                        class="col-xxl col-xl-6 col-lg-6 col-md-6 col-6
+                 black-partner-block-outside d-flex align-items-center justify-content-center
+                  p-0 me-xxl-2 mb-xl-3 mb-lg-3 mb-md-3 mb-3">
+                    <div class="white-partner-block-inside d-flex justify-content-center align-items-center p-4">
+                        <img class="w-100" src="img/culturePartner.png" alt="culture-partner">
+                    </div>
+                </button>
+                <button id="partner3"
+                        class="col-xxl col-xl-6 col-lg-6 col-md-6 col-6
+                 black-partner-block-outside d-flex align-items-center justify-content-center
+                  p-0 me-xxl-2 me-xl-4 me-lg-4 me-md-4 me-4">
+                    <div class="white-partner-block-inside d-flex justify-content-center align-items-center p-4">
+                        <img class="w-100" src="img/futureOfRussiaPartner.png" alt="future-of-russia-partner">
+                    </div>
+                </button>
+                <button id="partner4"
+                        class="col-xxl col-xl-6 col-lg-6 col-md-6 col-6
+                 black-partner-block-outside d-flex align-items-center justify-content-center
+                  p-0">
+                    <div class="white-partner-block-inside d-flex justify-content-center align-items-center p-4">
+                        <img class="w-100" src="img/43Partners.png" alt="43-partner">
+                    </div>
+                </button>
+            </div>
+            <button id="slider-next" onclick="clickNext()" class="d-flex justify-content-center align-items-center img-arrow left-arrow" style="z-index: 1">
+                <img src="img/leftArrow.png" alt="" width="11" height="19">
+            </button>
+        </div>
+    </main>
+<!-- Подвал -->
+    <footer>
+        <div class="container-fluid all-div-footer d-flex flex-md-column pt-3 pb-3">
+            <div class="row">
+                <div class="col-xl-9 col-md-7 d-flex align-items-center justify-content-md-start justify-content-center mb-md-0 mb-2">
+                    <p class="text-md-start text-center">Государственное автономное учреждение культуры Амурской области “Амурский областной Дом народного творчества”</p>
+                </div>
+                <div class="col-xl-3 col-md-5 d-flex align-items-center justify-content-md-end justify-content-center">
+                    <p class="text-md-start text-center">SP-Artgroup</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/swiper-bundle.min.js"></script>
+    <script src="js/mySwipers.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

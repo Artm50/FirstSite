@@ -1,0 +1,1428 @@
+@font-face {
+    font-family: "MullerThin";
+
+    src: url("../font/100WeightMullerThin.otf") format("opentype");
+    font-style: normal;
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: "MullerUltraLight";
+
+    src: url("../font/200WeightMullerUltraLight.otf") format("opentype");
+    font-style: normal;
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: "MullerRegular";
+
+    src: url("../font/400WeightMullerRegular.otf") format("opentype");
+    font-style: normal;
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: "MullerMedium";
+
+    src: url("../font/500WeightMullerMedium.otf") format("opentype");
+    font-style: normal;
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: "MullerBold";
+
+    src: url("../font/700WeightMullerBold.otf") format("opentype");
+    font-style: normal;
+    font-weight: normal;
+}
+
+@font-face {
+    font-family: "MullerBlack";
+
+    src: url("../font/900WeightMullerBlack.otf") format("opentype");
+    font-style: normal;
+    font-weight: normal;
+}
+
+.back-black {
+    height: 40px;
+    width: 177px;
+    background: black;
+    clip-path: polygon(0 20%, 15% 0, 100% 0, 100% 100%, 0 100%, 0 10%);
+    font-size: 12px;
+}
+
+.install-black {
+    height: 40px;
+    width: 108px;
+    background: black;
+    clip-path: polygon(0 20%, 15% 0, 100% 0, 100% 100%, 0 100%, 0 10%);
+    font-size: 12px;
+}
+
+.install-black:active {
+    background: #F84435;
+}
+
+.back-black:active {
+    background: #F84435;
+}
+
+.my-text-style-ui-span {
+    font-size: 12px;
+    font-family: MullerBold, serif;
+}
+
+.black-box-calendar {
+    width: 46px;
+    height: 40px;
+    background: black;
+    clip-path: polygon(0 20%, 15% 0, 100% 0, 100% 100%, 0 100%, 0 10%);
+}
+
+.black-box-calendar:active {
+    background: #F84435;
+}
+
+.medium-font-muller {
+    font-family: MullerMedium, serif;
+    font-size: 14px;
+}
+
+body {
+    font-family: MullerRegular, serif;
+    font-size: 12px;
+    background: #F4F4F4;
+    overflow-x: hidden;
+}
+
+q {
+    quotes: "«" "»";
+}
+
+button {
+    padding: 0;
+    margin: 0;
+}
+
+p {
+    margin: 0;
+}
+
+button {
+    border: 0 solid transparent;
+}
+
+footer {
+    background: black;
+    p {
+        color: white;
+        font-family: MullerRegular, serif;
+        font-size: 12px;
+    }
+}
+
+main {
+    p {
+        font-family: MullerRegular, serif;
+        font-size: 14px;
+    }
+
+    h1 {
+        font-family: MullerBlack, serif;
+        font-size: 36px;
+    }
+
+    h2 {
+        font-family: MullerBlack, serif;
+        font-size: 36px;
+        color: white;
+        margin: 0;
+    }
+
+    button {
+        font-family: MullerBold, serif;
+        font-size: 14px;
+        background: transparent;
+        width: 100%;
+        height: 100%;
+        color: white;
+        text-transform: uppercase;
+    }
+
+    span {
+        font-family: MullerBlack, serif;
+        font-size: 36px;
+    }
+}
+
+.h1-for-ui {
+    font-size: 36px;
+    font-family: MullerBlack, serif;
+}
+
+.for-img-ui {
+    width: 100%;
+    height: 410px;
+    object-fit: cover; /* Обрезает изображение, чтобы оно соответствовало размеру контейнера, сохраняя пропорции */
+    clip-path: polygon(0 0, 95% 0,100% 5%, 100% 100%, 0 100% );
+}
+
+.re-font-size {
+    font-size: 14px;
+    font-family: MullerRegular, serif;
+}
+
+.container-fluid.all-div-header {
+    padding-left: 20%;
+    padding-right: 20%;
+}
+
+.container-fluid.all-div-main {
+    padding-left: 20%;
+    padding-right: 20%;
+}
+
+.container-fluid.all-div-footer {
+    padding-left: 20%;
+    padding-right: 20%;
+}
+
+.header-img-style {
+    margin-right: 8px;
+}
+
+.eye-parameter {
+    margin-right: 24px;
+    width: 50%;
+    height: 60%;
+}
+
+/* контейнер для поиска */
+.my-black-box1 {
+    width: 56px;
+    height: 42px;
+    background: #000;
+    clip-path: polygon(0 0, 100% 0, 100% 50%, 80% 100% , 0 100%); /* построение фигуры по точкам */
+}
+
+/* контейнер для бургер меню */
+.my-orange-box1 {
+    width: 85px;
+    height: 56px;
+    background: #F84435;
+    clip-path: polygon(0 0, 100% 0, 100% 100% , 10% 100%, 0 60%); /* построение фигуры по точкам */
+    padding: 0;
+}
+
+/* первый контейнер из двух, которые соеденены в header */
+.my-black-box2 {
+    width: 70%;
+    height: 55px;
+    background: #000;
+    clip-path: polygon(0 0, 80% 0, 100% 20%, 100% 100%, 0 100%); /* построение фигуры по точкам */
+}
+
+/* второй из соединённых контейнеров, которые соеденены в header */
+.my-orange-box2 {
+    width: 35%;
+    height: 55px;
+    background: #F84435;
+    clip-path: polygon(0 20%, 40% 0, 100% 0, 100% 100% , 0 100%); /* построение фигуры по точкам */
+
+    ul {
+        margin: 0;
+        padding: 0;
+        li {
+            font-size: 6px;
+            margin-bottom: -2px;
+            margin-top: -2px;
+            margin-left: -4px;
+            font-family: MullerThin, serif;
+            color: white;
+        }
+    }
+}
+
+.black-box-for-slider {
+    height: 10px;
+    width: 10px;
+    background: white;
+    z-index: 10;
+    position: relative;
+    right: 20px;
+}
+
+.black-box-for-slider:active {
+    background: black;
+}
+
+.slider-photo {
+    right: 20%;
+    top: 30%;
+}
+
+/* первый контейнер из двух, соединённые в main */
+.my-black-box-main1 {
+    width: 145px;
+    height: 56px;
+    background: #000;
+    clip-path: polygon(0 0, 80% 0, 100% 20%, 100% 100%, 0 100%); /* построение фигуры по точкам */
+}
+
+/* второй из соединённых контейнеров, соединённые в main */
+.my-orange-box-main1 {
+    width: 20%;
+    height: 56px;
+    background: #F84435;
+    clip-path: polygon(0 20%, 40% 0, 100% 0, 100% 100% , 0 100%); /* построение фигуры по точкам */
+}
+
+.img-click-style {
+    height: 40%;
+    width: 35%;
+}
+
+/* внешний из двух контейнеров в main */
+.my-black-box-main2 {
+    width: fit-content;
+    height: 50%;
+    background: #000;
+    margin-left: 2%;
+    clip-path: polygon(0 0, 80% 0, 100% 15%, 100% 100%, 0 100%); /* построение фигуры по точкам */
+    z-index: 1;
+}
+
+/* внутренний из двух контейнеров в main */
+.my-orange-box-main2 {
+    width: 181px;
+    height: 119px;
+    margin-right: 50px;
+    background: #F84435;
+    clip-path: polygon(0 20%, 25% 0, 100% 0, 100% 100% , 0 100%); /* построение фигуры по точкам */
+}
+
+/* первый контейнер из двух, соединённые для карточек */
+.my-black-box-card {
+    width: 113px;
+    height: 40px;
+    background: #000;
+    clip-path: polygon(0 0, 80% 0, 100% 20%, 100% 100%, 0 100%); /* построение фигуры по точкам */
+}
+
+.my-black-box-card:active {
+    background: #F84435;
+    border-color: #F84435;
+}
+
+/* второй из соединённых контейнеров, соединённые для карточек */
+.my-orange-box-card {
+    width: 46px;
+    height: 40px;
+    background: #F84435;
+    clip-path: polygon(0 20%, 40% 0, 100% 0, 100% 100% , 0 100%); /* построение фигуры по точкам */
+}
+
+.check-button {
+    .standard {
+        display: inline-block;
+    }
+    .hover {
+        display: none;
+    }
+}
+
+.check-button:active {
+    .standard {
+        display: none;
+    }
+    .hover {
+        display: inline-block;
+    }
+}
+
+.check-button-for-div:active {
+    background: #F84435;
+}
+
+.check-button-for-div {
+    background: black;
+}
+
+/* стили для кнопки меню "события" */
+.dropdown-menu-style {
+    color: white;
+    font-family: MullerBold, serif;
+    font-size: 14px;
+    text-transform: uppercase;
+    width: 100%;
+    height: 56px;
+    padding-left: 10%;
+    background: #F84435;
+    clip-path: polygon(0 0, 100% 0, 100% 65%, 95% 100%, 0 100%); /* построение фигуры по точкам */
+    z-index: 0;
+}
+
+.dropdown-menu-style[aria-expanded="false"] {
+    color: black;
+    background: transparent;
+}
+
+.dropdown-menu-style[aria-expanded="true"] {
+    color: white;
+    background: #F84435;
+}
+
+/* стиль для основания меню "события" */
+.dropdown-list-style {
+    background: black;
+    clip-path: polygon(0 0, 95% 0, 100% 20%, 100% 100%, 0 100%);
+    width: 100%;
+    min-width: unset; /* убираем стандартный min-width из Bootstrap */
+    z-index: 3;
+}
+
+/* стиль для элементов меню "события" */
+.dropdown-elem-list {
+    color: white;
+    font-family: MullerBold, serif;
+    text-transform: uppercase;
+    font-size: 14px;
+    padding-left: 10% !important;
+    padding-right: 0 !important;
+}
+
+/* стрелки для текста в header */
+.arrow {
+    width: 7px;
+    height: 7px;
+    border-right: 2px solid black; /* Цвет стрелки */
+    border-bottom: 2px solid black; /* Цвет стрелки */
+    transition: transform 0.3s ease-in-out;
+    transform: rotate(45deg);
+    margin-bottom: 5px;
+}
+
+/* отрисовка стрелки в header для меню "события" */
+.dropdown-toggle {
+    .arrow {
+        width: 7px;
+        height: 7px;
+        border-right: 2px solid black; /* Цвет стрелки */
+        border-bottom: 2px solid black; /* Цвет стрелки */
+        transition: transform 0.3s ease-in-out;
+        margin-left: 5%;
+    }
+}
+
+/* Поворот при открытии выпадающего меню */
+.dropdown-toggle[aria-expanded="true"] .arrow {
+    transform: rotate(225deg);
+    border-right: 2px solid white; /* Цвет стрелки */
+    border-bottom: 2px solid white; /* Цвет стрелки */
+}
+
+/* поворот при закрытии */
+.dropdown-toggle[aria-expanded="false"] .arrow {
+    transform: rotate(45deg);
+    border-right: 2px solid black; /* Цвет стрелки */
+    border-bottom: 2px solid black; /* Цвет стрелки */
+}
+
+.arrow-2 {
+    width: 7px;
+    height: 7px;
+    border-right: 2px solid white; /* Цвет стрелки */
+    border-bottom: 2px solid white; /* Цвет стрелки */
+    transform: rotate(130deg);
+    margin-bottom: 3px;
+    margin-right: 12px;
+    margin-left: 20px;
+}
+
+
+/* удаление стрелки у меню "события" */
+.no-caret::after {
+    display: none !important;
+}
+
+.hover-button:active {
+    background: #F84435;
+    border-color: #F84435;
+}
+
+.header-sub-menu {
+    text-transform: uppercase;
+    font-size: 14px;
+    font-family: MullerBold, serif;
+    margin-right: 5px;
+}
+
+.img-dance-man {
+    height: 100%;
+    width: 100%;
+    clip-path: polygon(0 20%, 23% 0, 100% 0, 100% 100%, 0 100%);
+    z-index: 0;
+}
+
+.image-container {
+    margin-left: -8%;
+}
+
+.image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Обрезает изображение, чтобы оно соответствовало размеру контейнера, сохраняя пропорции */
+}
+
+.decoration-p {
+    text-decoration: underline;
+    text-decoration-color: #F84435;
+    text-underline-offset: 3px;
+    color: black;
+}
+
+.decoration-p:hover {
+    color: #F84435;
+}
+
+.card-in-main-container {
+    width: 90%;
+    height: 436px;
+    background: white;
+    color: white;
+    clip-path: polygon(0 0, 100% 0, 100% 70%, 90% 78%, 100% 86%, 100% 100%, 0 100%);
+}
+
+.card-in-main-container-more-data {
+    width: 90%;
+    height: 436px;
+    background: black;
+    color: white;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, 0 60%, 5% 55%, 0 50%, 0 25%, 5% 20%, 0 15%, 0 0);
+}
+
+/* обозначение возрастного ограничения мероприятия */
+.orange-container-card {
+    background: #F84435;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 40% 100%, 0 80%);
+    border-radius: 0;
+    height: 39px;
+    width: 45px;
+}
+
+/* крестик в расскрытом виде мероприятия */
+.white-container-card {
+    background: white;
+    border: 1px solid white;
+    height: 39px;
+    width: 45px;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 40% 100%, 0 80%);
+}
+
+.white-container-card:active {
+    background: #F84435;
+    border: 0;
+}
+
+/* обозначение направления мероприятия */
+.black-container-card {
+    display: inline-block;
+    width: fit-content;
+    padding: 7px 10px 6px;
+    margin-left: 10%;
+    text-transform: lowercase;
+    background: black;
+    clip-path: polygon(0 0, 85% 0, 100% 20%, 100% 100%, 0 100%);
+}
+
+/* дата мероприятия */
+.sub-white-container-card {
+    display: inline-block;
+    width: fit-content;
+    padding: 7px 10px 6px;
+    margin-left: 10%;
+    margin-top: 24px;
+    background: white;
+    color: black;
+    clip-path: polygon(0 0, 85% 0, 100% 20%, 100% 100%, 0 100%);
+    p {
+        font-size: 14px;
+        font-family: MullerBlack, serif;
+    }
+}
+
+/* название мероприятия */
+.for-more-data-container-card {
+    display: inline-block;
+    width: 80%;
+    margin-left: 10%;
+    color: white;
+    margin-top: -5%;
+    span {
+        font-size: 21px;
+        font-family: MullerBlack, serif;
+    }
+}
+
+/* точное время в дате */
+.for-time-container-card {
+    width: fit-content;
+    height: fit-content;
+    padding: 1%;
+    color: white;
+    background: white;
+    clip-path: polygon(0 0, 80% 0, 100% 20%, 100% 100%, 0 100%);
+    p {
+        font-size: 14px;
+        font-family: MullerBlack, serif;
+    }
+}
+
+/* точное время в дате */
+.for-time-container-card-inside {
+    width: 60px;
+    height: 30px;
+    color: white;
+    background: black;
+    clip-path: polygon(0 0, 80% 0, 100% 20%, 100% 100%, 0 100%);
+    font-size: 14px;
+    font-family: MullerBlack, serif;
+}
+
+.for-time-in-open-card {
+    margin-left: 10%;
+    margin-top: 5%;
+}
+
+.for-time-container-card:active {
+    background: #F84435;
+}
+
+.text-year {
+    font-size: 16px;
+    font-family: MullerBlack, serif;
+}
+
+.text-direction {
+    color: white;
+    font-size: 14px;
+    font-family: MullerBlack, serif;
+}
+
+.text-event {
+    font-family: MullerBlack, serif;
+    font-size: 21px;
+    color: black;
+    margin-left: 10%;
+    margin-top: 25px;
+    width: 80%;
+    height: 20%;
+    line-height: 0.9;
+}
+
+.main-con-dance-man {
+    margin-left: 4%;
+    margin-top: 5%;
+    width: 40%;
+}
+
+.photo-card {
+    width: 100%;
+    clip-path: polygon(0 28%, 25% 0, 100% 0, 100% 80%, 95% 100%, 0 100%);
+}
+
+.gray-news-block-outside {
+    width: 95%;
+    height: 100%;
+    background: #F4F4F4;
+    clip-path: polygon(0 10%, 10% 0, 100% 0, 100% 100%, 0 100%);
+}
+
+.white-ui-news-block-outside {
+    width: 24%;
+    height: 100%;
+    background: white;
+    clip-path: polygon(0 10%, 10% 0, 100% 0, 100% 100%, 0 100%);
+}
+
+.white-ui-news-block-outside:active {
+    background: #F84435;
+}
+
+.gray-news-block-outside:active {
+    background: #F84435;
+}
+
+.white-news-block {
+    width: 97%;
+    height: 95%;
+    padding-bottom: 20%;
+    margin-top: 5px;
+    background: white;
+    clip-path: polygon(0 10%, 10% 0, 100% 0, 100% 100%, 0 100%);
+
+    span {
+        font-size: 21px;
+    }
+}
+
+.gray-ui-news-block {
+    width: 97%;
+    height: 95%;
+    padding-bottom: 20%;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    background: #F4F4F4 !important;
+    clip-path: polygon(0 10%, 10% 0, 100% 0, 100% 100%, 0 100%);
+
+    span {
+        font-size: 21px;
+    }
+}
+
+.black-box-pdf-ui {
+    width: 170px;
+    height: 152px;
+    background: black;
+    clip-path: polygon(0 0, 80% 0, 100% 10%, 100% 100%, 0 100%); /* построение фигуры по точкам */
+}
+
+.white-box-pdf-ui {
+    width: 1000px;
+    height: 152px;
+    background: white;
+    clip-path: polygon(0 10%, 5% 0, 100% 0, 100% 100%, 0 100%, 0 10%);
+}
+
+.my-text-style-ui-p {
+    font-size: 18px;
+    font-family: MullerBold, serif;
+}
+
+.for-p-news {
+    margin-left: 18px;
+    width: 90%;
+    margin-top: 24px;
+    font-family: MullerBold, serif;
+    font-size: 21px;
+    color: black;
+    text-transform: capitalize;
+    line-height: 1;
+}
+
+.gray-news-block-inside {
+    display: inline-block;
+    width: fit-content;
+    height: fit-content;
+    padding: 8px 14px 5px 11px;
+    margin-left: 18px;
+    margin-top: 18px;
+    background: #F4F4F4;
+    color: black;
+    clip-path: polygon(0 0, 85% 0, 100% 20%, 100% 100%, 0 100%);
+
+    span {
+        font-size: 14px;
+        font-family: MullerBold, serif;
+    }
+}
+
+.scroll-bar {
+    height: 4px;
+    width: 100%;
+    margin-top: 43px;
+    background: #E0E0E0;
+    scroll-snap-type: x;
+}
+
+.black-block-scroll {
+    width: 20px;
+    height: 10px;
+    background: black;
+    clip-path: polygon(0 30%, 30% 0, 100% 0, 100% 100%, 0 100%);
+    scroll-behavior: smooth;
+}
+
+.black-block-scroll:active {
+    background: #F84435;
+}
+
+.gallery-img {
+    height: 235px;
+}
+
+.black-partner-block-outside {
+    width:  22%;
+    height: 100%;
+    background: black;
+    clip-path: polygon(0 10%, 10% 0, 100% 0, 100% 100%, 0 100%);
+}
+
+.black-partner-block-outside:active {
+    background: #F84435;
+}
+
+.white-partner-block-inside {
+    width: 97%;
+    height: 97%;
+    background: white;
+    clip-path: polygon(0 10%, 10% 0, 100% 0, 100% 100%, 0 100%);
+}
+
+.news {
+    height: 507px;
+    margin-top: 80px;
+}
+
+.photo-prev-footer {
+    margin-top: 10px;
+}
+
+.img-arrow {
+    width: fit-content;
+    height: 100px;
+}
+
+.slider {
+    margin: 0 auto;
+    max-width: 100%;
+}
+
+.slider2 {
+    margin: 0 auto;
+    max-width: 60%;
+}
+
+.slider3 {
+    margin: 0 auto;
+    max-width: 60%;
+}
+
+
+.swiper-container {
+    padding-bottom: 20px;
+}
+
+.swiper-container2
+{
+    margin-left:auto;
+    margin-right:auto;
+    position:relative;
+    overflow:hidden;
+    z-index:1;
+    padding-bottom: 20px;
+}
+
+.swiper-container3
+{
+    margin-left:auto;
+    margin-right:auto;
+    position:relative;
+    overflow:hidden;
+    z-index:1;
+    padding-bottom: 20px;
+}
+
+
+/* Стиль для полосы */
+.swiper-scrollbar {
+    background: #e0e0e0; /* светлый фон */
+    height: 10px;       /* толщина полосы */
+}
+
+/* Стиль для полосы */
+.swiper-scrollbar2 {
+    background: #e0e0e0; /* светлый фон */
+    height: 10px;       /* толщина полосы */
+}
+
+/* Стиль для полосы */
+.swiper-scrollbar3 {
+    background: #e0e0e0; /* светлый фон */
+    height: 10px;       /* толщина полосы */
+}
+
+
+/* Сам ползунок */
+.swiper-scrollbar-drag {
+    height: 12px !important ;
+    background: black !important;
+    clip-path: polygon(0 30%, 30% 0, 100% 0, 100% 100%, 0 100%);
+    scroll-behavior: smooth;
+    border-radius: 0 !important;
+    top: -50% !important;
+}
+
+/* Сам ползунок */
+.swiper-scrollbar-drag:active {
+    background: #F84435 !important;
+}
+
+.swiper-container-horizontal > .swiper-scrollbar {
+    border-radius: 2px;
+    height: 5px;
+    width: 60% !important;
+    bottom: 0;
+    left: 20% !important;
+    margin-bottom: 30px !important;
+}
+
+.swiper-container-horizontal > .swiper-scrollbar2 {
+    border-radius: 2px;
+    height: 5px;
+    width: 100% !important;
+    bottom: 0;
+    left: 20% !important;
+    margin-bottom: 30px !important;
+}
+
+.swiper-container-horizontal > .swiper-scrollbar3 {
+    border-radius: 2px;
+    height: 5px;
+    width: 100% !important;
+    bottom: 0;
+    left: 20% !important;
+    margin-bottom: 30px !important;
+}
+
+.swiper-wrapper img {
+    width: 100%;
+}
+
+@media (min-width: 1200px) and (max-width: 1399px) {
+
+    .container-fluid.all-div-header {
+        padding-left: 15%;
+        padding-right: 15%;
+    }
+
+    .container-fluid.all-div-main {
+        padding-left: 15%;
+        padding-right: 15%;
+    }
+
+    .container-fluid.all-div-footer {
+        padding-left: 15%;
+        padding-right: 15%;
+    }
+
+    .for-time-container-card-inside {
+        width: 46px;
+        height: 23px;
+        font-size: 12px;
+    }
+
+    .black-partner-block-outside {
+        width: 350px;
+        height: 140px;
+    }
+
+    .white-news-block {
+        span {
+            font-size: 18px;
+        }
+    }
+
+    .slider-photo {
+        right: 15%;
+        top: 30%;
+    }
+
+    .img-arrow {
+        width: fit-content;
+        height: 300px;
+    }
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+
+    .container-fluid.all-div-header {
+        padding-left: 4%;
+        padding-right: 4%;
+    }
+
+    .container-fluid.all-div-main {
+        padding-left: 4%;
+        padding-right: 4%;
+    }
+
+    .container-fluid.all-div-footer {
+        padding-left: 4%;
+        padding-right: 4%;
+    }
+
+    span {
+        font-size: 12px;
+    }
+
+    .header-sub-menu {
+        font-size: 12px;
+        margin-right: 5px;
+    }
+
+    .dropdown-menu-style {
+        font-size: 12px;
+        height: 50px;
+    }
+
+    .dropdown-elem-list {
+        font-size: 12px;
+    }
+
+    .my-orange-box1 {
+        width: 75px;
+        height: 50px;
+    }
+
+    .my-black-box2 {
+        height: 50px;
+    }
+
+    .my-orange-box2 {
+        height: 50px;
+    }
+
+    main {
+        h1 {
+            font-size: 30px;
+        }
+
+        h2 {
+            font-size: 24px;
+        }
+    }
+
+    .my-black-box-main1 {
+        width: 128px;
+        height: 50px;
+    }
+
+    .my-orange-box-main1 {
+        width: 23%;
+        height: 50px;
+    }
+
+    .my-black-box-main2 {
+        height: 40%;
+    }
+
+    .my-orange-box-main2 {
+        width: 128px;
+        height: 84px;
+    }
+
+    .white-news-block {
+        span {
+            font-size: 18px;
+        }
+    }
+
+    .news {
+        height: 400px;
+        margin-top: 40px;
+    }
+
+    .black-partner-block-outside {
+        width: 360px;
+        height: 145px;
+    }
+
+    .slider-photo {
+        right: 4%;
+        top: 30%;
+    }
+
+    .img-arrow {
+        width: fit-content;
+        height: 300px;
+    }
+
+    .left-arrow {
+        margin-right: 5%;
+    }
+
+    .right-arrow {
+        margin-left: 5%;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+
+    .header-sub-menu {
+        font-size: 12px;
+        margin-right: 5px;
+    }
+
+    .dropdown-menu-style {
+        font-size: 12px;
+        height: 50px;
+    }
+
+    .dropdown-elem-list {
+        font-size: 12px;
+    }
+
+    .my-orange-box1 {
+        width: 75px;
+        height: 50px;
+    }
+
+    .my-black-box2 {
+        height: 50px;
+    }
+
+    .my-orange-box2 {
+        height: 50px;
+    }
+
+    main {
+        h1 {
+            font-size: 30px;
+        }
+
+        h2 {
+            font-size: 24px;
+        }
+    }
+
+    .my-black-box-main1 {
+        width: 128px;
+        height: 50px;
+    }
+
+    .my-orange-box-main1 {
+        width: 23%;
+        height: 50px;
+    }
+
+    .my-black-box-main2 {
+        height: 40%;
+        margin-left: 0;
+    }
+
+    .my-orange-box-main2 {
+        width: 128px;
+        height: 84px;
+    }
+
+    .white-news-block {
+        span {
+            font-size: 18px;
+        }
+    }
+
+    .container-fluid.all-div-header {
+        padding-left: 2%;
+        padding-right: 2%;
+    }
+
+    .container-fluid.all-div-main {
+        padding-left: 2%;
+        padding-right: 2%;
+    }
+
+    .container-fluid.all-div-footer {
+        padding-left: 2%;
+        padding-right: 2%;
+    }
+
+    .for-time-container-card-inside {
+        width: 50px;
+        height: 25px;
+        font-size: 12px;
+    }
+
+    .white-news-block {
+        span {
+            font-size: 18px;
+        }
+    }
+
+    .news {
+        height: 400px;
+        margin-top: 40px;
+    }
+
+    .black-partner-block-outside {
+        width: 310px;
+        height: 125px;
+    }
+
+    .slider-photo {
+        right: 2%;
+        top: 25%;
+    }
+
+    .img-arrow {
+        width: fit-content;
+        height: 250px;
+    }
+
+    .left-arrow {
+        margin-right: 3%;
+    }
+
+    .right-arrow {
+        margin-left: 3%;
+    }
+}
+
+@media (min-width: 576px) and (max-width: 767px) {
+
+    .container-fluid.all-div-header {
+        padding-left: 2%;
+        padding-right: 2%;
+    }
+
+    .container-fluid.all-div-main {
+        padding-left: 2%;
+        padding-right: 2%;
+    }
+
+    .container-fluid.all-div-footer {
+        padding-left: 2%;
+        padding-right: 2%;
+    }
+
+    .my-orange-box1 {
+        width: 60px;
+        height: 42px;
+    }
+
+    .header-sub-menu {
+        font-size: 12px;
+        margin-right: 5px;
+    }
+
+    .dropdown-menu-style {
+        font-size: 12px;
+        height: 50px;
+    }
+
+    .dropdown-elem-list {
+        font-size: 12px;
+    }
+
+    .my-black-box2 {
+        height: 50px;
+    }
+
+    .my-orange-box2 {
+        height: 50px;
+    }
+
+    main {
+        h1 {
+            font-size: 30px;
+        }
+
+        h2 {
+            font-size: 24px;
+        }
+    }
+
+    .main-con-dance-man {
+        width: 70%;
+    }
+
+    .my-black-box-main1 {
+        width: fit-content;
+        height: 50px;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    /* обновление из за padding */
+    .my-black-box-main1:active {
+        background: #F84435;
+    }
+
+    .my-orange-box-main1 {
+        width: fit-content;
+        height: 50px;
+        padding-right: 20px;
+        padding-left: 20px;
+    }
+
+    .img-click-style {
+        height: 40%;
+        width: 100%;
+    }
+
+    .my-black-box-main2 {
+        height: 50%;
+        margin-left: 0;
+    }
+
+    .my-orange-box-main2 {
+        width: 128px;
+        height: 84px;
+        margin-right: 60px;
+        margin-top: 60px;
+    }
+
+    .image-container {
+        margin-left: -12%;
+    }
+
+    .text-event {
+        font-size: 18px;
+    }
+
+    .white-news-block {
+        span {
+            font-size: 18px;
+        }
+    }
+
+    .black-partner-block-outside {
+        width: 250px;
+        height: 100px;
+    }
+
+    .slider-photo {
+        right: 2%;
+        top: 55%;
+    }
+
+    .img-arrow {
+        width: fit-content;
+        height: 250px;
+    }
+
+    .left-arrow {
+        margin-right: 1%;
+    }
+
+    .right-arrow {
+        margin-left: 1%;
+    }
+}
+@media (min-width: 319px) and (max-width: 575px) {
+
+    .container-fluid.all-div-header {
+        padding-left: 2%;
+        padding-right: 2%;
+    }
+
+    .container-fluid.all-div-main {
+        padding-left: 2%;
+        padding-right: 2%;
+    }
+
+    .container-fluid.all-div-footer {
+        padding-left: 2%;
+        padding-right: 2%;
+    }
+
+    main {
+        h1 {
+            font-size: 24px;
+        }
+
+        h2 {
+            font-size: 24px;
+        }
+    }
+
+    .my-orange-box1 {
+        width: 60px;
+        height: 42px;
+    }
+
+    .medium-font-muller {
+        font-size: 12px;
+    }
+
+    .eye-parameter {
+        margin-right: 12px;
+        width: 65%;
+        height: 60%;
+    }
+
+    .my-black-box2 {
+        height: 50px;
+    }
+
+    .my-orange-box2 {
+        height: 50px;
+    }
+
+    .main-con-dance-man {
+        width: 70%;
+    }
+
+    .my-black-box-main1 {
+        width: fit-content;
+        height: 50px;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    /* обновление из за padding */
+    .my-black-box-main1:active {
+        background: #F84435;
+    }
+
+    .my-orange-box-main1 {
+        width: fit-content;
+        height: 50px;
+        padding-right: 20px;
+        padding-left: 20px;
+    }
+
+    .img-click-style {
+        height: 40%;
+        width: 100%;
+    }
+
+    .my-black-box-main2 {
+        height: 60%;
+        margin-left: 0;
+    }
+
+    .my-orange-box-main2 {
+        width: 128px;
+        height: 84px;
+        margin-right: 60px;
+        margin-top: 120px;
+    }
+
+    .image-container {
+        margin-left: -25%;
+    }
+
+    .white-news-block {
+        span {
+            font-size: 18px;
+        }
+    }
+
+    .black-partner-block-outside {
+        width: 40%;
+        height: 50%;
+    }
+
+    .slider-photo {
+        right: 2%;
+        top: 45%;
+    }
+
+    .img-arrow {
+        width: fit-content;
+        height: 170px;
+    }
+}
+
+@media (min-width: 319px) {
+
+    .scroll-content {
+        scrollbar-width: none;
+        flex-wrap: nowrap; /* отключаем перенос */
+        overflow-x: auto;
+        width: 100%;
+    }
+}
