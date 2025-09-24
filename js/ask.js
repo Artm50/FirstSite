@@ -25,8 +25,6 @@ $("#data-form").on("submit", function (event) {
     email: $("#mail").val(),
     phone: $("#phone").val()
   };
-
-
   
   const mainForm = document.getElementById("#data-form");
   const finish = document.getElementById("#finish");
